@@ -1,0 +1,6 @@
+name: SolitariansLeaderboardAPI
+version: 1.0.0
+main: com.solitarians.leaderboard.SolitariansLeaderboardAPI
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+description: Read-only JSON endpoint for SOLITARIANS top shards and weekly kills.

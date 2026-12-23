@@ -1,0 +1,8 @@
+# Read-only leaderboard endpoint. Keep the port assigned in Serein.
+host: 0.0.0.0
+port: 25599
+# Refresh placeholders on the main server thread every 30 seconds.
+refresh-seconds: 30
+# Optional shared token. Leave blank for public read-only access.
+# If set, website requests must include ?key=YOUR_TOKEN
+access-key: ""
